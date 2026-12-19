@@ -7,7 +7,7 @@ Loan Decision Bot is a modern web app for exploring loan approval decisions usin
 - Guided loan application form for collecting applicant information 
 - Local prediction logic based on a bundled model definition
 - Clear approval/denial outcome with a simple explanation
-- Responsive UI built with React, TypeScript, and Tailwind-inspired styling
+- Responsive UI built with React, TypeScript, and Tailwind-inspired styling 
 - Easy local development workflow with Vite and TanStack Start
 
 ## Tech stack
